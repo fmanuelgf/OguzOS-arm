@@ -195,6 +195,8 @@ scripts/    — QEMU launcher (run.sh) and UTM image builder (mkimage.sh)
 build/      — Generated object files and binaries (gitignored)
 ```
 
+For a detailed explanation of the boot sequence, runtime event loops, subsystem boundaries, persistence, and extension points, see [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Technical Details
 
 - **Freestanding C++17** — no STL, no libc, no exceptions, no RTTI
