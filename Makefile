@@ -224,7 +224,7 @@ DISK_IMG = disk.img
 DISK_SIZE_MB = 4
 
 $(DISK_IMG):
-	dd if=/dev/zero of=$@ bs=1m count=$(DISK_SIZE_MB) 2>/dev/null
+	dd if=/dev/zero of=$@ bs=512b count=$(DISK_SIZE_MB) 2>/dev/null
 	@echo "Created $(DISK_IMG) ($(DISK_SIZE_MB) MB)"
 
 # Run with QEMU — text-only mode (no GUI)
